@@ -30,7 +30,7 @@
 ## 🛠️ Languages & Technologies
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=python,c,cpp,linux,ubuntu,bash,git,github,vscode,wireshark,burpsuite" />
+  <img src="https://skillicons.dev/icons?i=python,c,cpp,linux,ubuntu,bash,git,github,vscode,wireshark,burp suite" />
 </p>
 
 <p align="center">
