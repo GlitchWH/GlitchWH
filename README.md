@@ -27,7 +27,7 @@
 
 ---
 
-## 🛠️ Languages & Technologies
+## 🛠️ Languages & Tools
 
 
 <p align="center">
