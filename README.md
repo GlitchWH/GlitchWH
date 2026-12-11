@@ -30,10 +30,10 @@
 ## 🛠️ Languages & Technologies
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=python,c,cpp,linux,ubuntu,bash,git,github,vscode,wireshark" />
+  <img src="https://skillicons.dev/icons?i=python,c,cpp,linux,ubuntu,bash,git,github,vscode" />
+  <img src="https://skillicons.dev/icons?i=wireshark" />
   <img src="https://img.shields.io/badge/Burp%20Suite-FF6633?style=for-the-badge&logo=burpsuite&logoColor=white" />
 </p>
-
 
 ## 🛡️ Security & Networking
 
