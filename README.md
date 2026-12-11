@@ -29,11 +29,13 @@
 
 ## 🛠️ Languages & Technologies
 
+
 <p align="center">
   <img src="https://skillicons.dev/icons?i=python,c,cpp,linux,ubuntu,bash,git,github,vscode" />
-  <img src="https://skillicons.dev/icons?i=wireshark" />
-  <img src="https://img.shields.io/badge/Burp%20Suite-FF6633?style=for-the-badge&logo=burpsuite&logoColor=white" />
+  <img src="https://img.shields.io/badge/Wireshark-1679A7?style=for-the-badge&logo=wireshark&logoColor=white" />
+  <img src="https://img.shields.io/badge/Burp_Suite-FF6633?style=for-the-badge&logo=burpsuite&logoColor=white" />
 </p>
+
 
 ## 🛡️ Security & Networking
 
