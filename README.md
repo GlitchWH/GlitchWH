@@ -51,7 +51,6 @@
   <img src="https://img.shields.io/badge/Suricata-IDS%2FIPS-EF3B2D?style=for-the-badge" />
   <img src="https://img.shields.io/badge/Fail2ban-Defense-222222?style=for-the-badge" />
   <img src="https://img.shields.io/badge/Lynis-Auditing-4B275F?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/Wireshark-Traffic%20Analysis-1679A7?style=for-the-badge&logo=wireshark&logoColor=white" />
   <img src="https://img.shields.io/badge/Cisco-Packet%20Tracer-1BA0D7?style=for-the-badge&logo=cisco&logoColor=white" />
 </p>
 
