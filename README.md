@@ -27,12 +27,17 @@
 
 ---
 
-## 🛠️ Languages & Tools
+<h3 align="left">🛠️ Languages & Tools</h3>
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=python,c,cpp,linux,ubuntu,bash,git,github,vscode" />
+</p>
 
 <hr>
+
 <p align="center">
   <img src="https://img.shields.io/badge/Wireshark-1679A7?style=for-the-badge&logo=wireshark&logoColor=white" />
-  <img src="https://img.shields.io/badge/Nmap-4682B4?style=for-the-badge&logo=nmap&logoColor=white" />
+  <img src="https://img.shields.io/badge/Nmap-4682B4?style=for-the-badge" />
   <img src="https://img.shields.io/badge/Burp_Suite-FF6633?style=for-the-badge&logo=burpsuite&logoColor=white" />
   <img src="https://img.shields.io/badge/Tor-7D4698?style=for-the-badge&logo=torproject&logoColor=white" />
   <img src="https://img.shields.io/badge/Torsocks-555555?style=for-the-badge" />
